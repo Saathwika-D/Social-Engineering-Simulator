@@ -1,0 +1,14 @@
+# Ignore python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Ignore local temporary executables
+cloudflared.exe
+
+# Ignore local database text logs (keeps your database clean on GitHub)
+captured_users.txt
+activity_log.txt
+users.txt
+log.txt

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Security Awareness Training</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; color: #1c1e21; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; }
+        .card { background: white; max-width: 700px; padding: 40px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); border-top: 8px solid #dc3545; }
+        h1 { color: #dc3545; margin-top: 0; }
+        .warning-box { background: #fff3cd; border-left: 5px solid #ffc107; padding: 20px; margin: 25px 0; text-align: left; }
+        h3 { margin-top: 0; color: #856404; }
+        ul { padding-left: 20px; line-height: 1.6; }
+        li { margin-bottom: 10px; }
+        .btn-group { display: flex; gap: 15px; justify-content: center; margin-top: 30px; }
+        .btn { padding: 12px 24px; text-decoration: none; border-radius: 6px; font-weight: 600; transition: 0.2s; }
+        .btn-primary { background: #007bff; color: white; border: none; }
+        .btn-primary:hover { background: #0056b3; }
+        .btn-dark { background: #343a40; color: white; }
+        .btn-dark:hover { background: #23272b; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>⚠️ You've been "Phished"!</h1>
+        <p>This is a simulated security test. If this were a real attack, your credentials would now be in the hands of a cybercriminal.</p>
+        
+        <div class="warning-box">
+            <h3>How could you have spotted this?</h3>
+            <ul>
+                <li><strong>The URL:</strong> Looked like <code>localhost</code> or a series of numbers instead of <code>google.com</code>.</li>
+                <li><strong>Urgency:</strong> The email used "Action Required" to make you panic and act without thinking.</li>
+                <li><strong>Insecure Connection:</strong> The site was likely using <code>http</code> instead of the secure <code>https</code>.</li>
+            </ul>
+        </div>
+
+        <p>In our lab, we use <strong>SHA-256 Hashing</strong> to show how security professionals protect data—even if a database is stolen, the actual passwords remain unreadable.</p>
+
+        <div class="btn-group">
+            <a href="/project-info" class="btn btn-primary">Project Details</a>
+            <a href="/admin-dashboard" class="btn btn-dark">View Captured Data</a>
+        </div>
+    </div>
+</body>
+</html>
